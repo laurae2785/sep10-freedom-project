@@ -1,4 +1,4 @@
-# Entry 2
+# Entry 2: Technology found in my project 
 ##### 11-16-2026
 
 Text
