@@ -24,7 +24,10 @@ These are the apps that are commonly used in this field to help them improve how
 * [Collaborate]( https://www.capterra.com/p/143681/Collaborate/#feature) Users highlight how easy it is to use this app, its often said that it makes communication along peers quick and reliable. Another highlighted feature is how well private client information is kept during the use of this app.
 * [telehealth](https://agentsofchangeprep.com/blog/the-role-of-technology-in-modern-social-work-practice/) This app is mostly recognized for their online therapy sessions, users often feel satisfied with this feature because it allows them to receive what they need from home or other places. In addition, Telehealth offers courses that will give you credits in different cases. Best part is, you can take them at your own time! 
 #### How did I revise my sources ?
-* I looked through the most recognized apps for social work, and I compared them one with another until I found what I thought would best match my project. Correspondingly, I read some fo the reviews from each app to  
+* I looked through the most recognized apps for social work, and I compared them one with another until I found what I thought would best match my project. Correspondingly, I read some fo the reviews from each app to see what others had to say about it (I got some of my informaition about the use of the app from there) and at the end, I picked the highest rated websites/apps for my technology part.
+
+## Engineering Desing Process:
+I'm currently in stage 1 part 2 of my engineering design process. in another words I'm in the research part which would be stage 1 where i gather all of the information i need to complete my final product. And part 2 because I re-arranged the content for my "preparation" based on what could better match my topic after laying it all out.
 
 
 
