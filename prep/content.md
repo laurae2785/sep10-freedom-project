@@ -64,12 +64,17 @@ Topic: **Social work**
    * telehealth:  https://agentsofchangeprep.com/blog/the-role-of-technology-in-modern-social-work-practice/
 <img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/33b0c5fd-071b-43e3-b5cf-7b8675f9a3e0" />
    
-
-
-
-
-  
-
 ## Part B: possible future technology
-* Idea
-  * Detail
+* Smart watch: 
+  * Voice commands.
+  * Gives you out loud reminders of things you asked.
+  * available in every language.
+  * Creates visible board with all of your cases/clients.
+  * Easy to carry 
+* Virtual reality contact lenses/ glasses:
+  *  Once put on, you'll be able to see the person on the other end.
+  *  Works by bluetooth and no need to be near the person!
+  *  You'll be able to hear them as if they were there.
+  *  People will be seen as holograms (in a realistic way)
+  *  Quick motion sensor
+  *  Multiple choices for environment/place to be at
