@@ -1,12 +1,12 @@
 # Content
 Topic: **Social work**
 
-## Overview/Introduction/Context
+## Introduction
 * Social work is profession with the aim of helping people who have social disadvantages or personal problems.
 * Social work has an extensive amount of fields in which you can specialize in depending on your experience level.
 * Some apps are now a big part of this position to help with the needs of clients and improve quality of results. 
 
-## Part A: Experience & complexity 
+## Existing technology: 
 
 ### Least complex + Least experience 
 ##### Degree:
@@ -70,7 +70,8 @@ Topic: **Social work**
   * Gives you out loud reminders of things you asked.
   * available in every language.
   * Creates visible board with all of your cases/clients.
-  * Easy to carry 
+  * Easy to carry
+  * multiple colors and styles for both the watch and the board
 * Virtual reality contact lenses/ glasses:
   *  Once put on, you'll be able to see the person on the other end.
   *  Works by bluetooth and no need to be near the person!
@@ -78,3 +79,8 @@ Topic: **Social work**
   *  People will be seen as holograms (in a realistic way)
   *  Quick motion sensor
   *  Multiple choices for environment/place to be at
+* Jewelry calendar:
+  * press on your chosen jewelry and a month, weekly and daily calendar will appear in front of you
+  * different styles (gold/silver)
+  * voice command typing
+  * separated by colors (important dates,rest days, social days)
