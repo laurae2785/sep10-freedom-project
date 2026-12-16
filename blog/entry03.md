@@ -4,8 +4,8 @@
 ## content: 
 
 ### How did I brainstorm part B for my content ? 
-
-
+ To begin with, I thought of some ideas inspired in movies/comics that I had previosly seen. Then, I combined those inpirations with my own creativity until I was happy with each idea. I wondered if those would be innovative ideas so I asked my mom and my sister if they thought it was good and they said it was pretty nice they also gave me some ideas as well and then, I was happy with the results! 
+ 
 
 
 
