@@ -1,8 +1,11 @@
-# Entry 3
-##### X/X/XX
+# Blog #3 
+#### 12/16/2026
 
-Text
+## content: 
 
-[Previous](entry02.md) | [Next](entry04.md)
+### How did I brainstorm part B for my content ? 
 
-[Home](../README.md)
+
+
+
+
