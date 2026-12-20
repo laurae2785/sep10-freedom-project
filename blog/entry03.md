@@ -19,8 +19,15 @@ For those I had a pretty good amount of bullet points describing how they will w
 * After I submitted my content and I had the approval of my teacher, I knew there was sufficient text and no other changes had to be made.
 
 ## Sources: 
-For my part B I did not really use any sources but instead, I looked through some of the websites of the old SEP students for inspiration and, I found out that another website had also used the *hologram* idea on his website but for a different purpose. This was [his website](https://shamsiddins3608.github.io/sep10-freedom-project/:).
-It was about architecture and when I read about it, I saw he used glasses to be able to see the hologram, so I thought... Some of my friends and people I know *also* use eye contacts SO I included that as well and make sure everyone would get something they are comfortable with and my product was adapted to my website's and topic's need with my own ideas.
+* For my part B I did not really use any sources but instead, I looked through some of the websites of the old SEP students for inspiration and, I found out that another website had also used the *hologram* idea on his website but for a different purpose. This was [his website](https://shamsiddins3608.github.io/sep10-freedom-project/:).
+* Additionally, I saw [another website](https://bekhruza2004.github.io/sep10-freedom-project/) that also used holograms and at that point, it was starting to interest me since it seemed very cool and futuristic! 
+  * The first one was about architecture and when I read about it, I saw he used glasses to be able to see the hologram, and I thought... Some of my friends and people I know *also* use eye contacts SO I included that as well and make sure everyone would get something they are comfortable with and my product was adapted to my website with my own ideas. In the second one was about animation, it talked about something that I immediately saw the potential to make it into my new technology. *Bring characters and drawings to life through motion! * Now, How could I use that as an inspiration for my project ? Well, I used that idea and included it to some of my ideas where I made **real** people come to **life** with the hologram and the part that I liked the most was that it was as if it was live. That was the idea I liked the most and I would like to someday see it become true!
+
+ ## Engineering Desing Process:
+ I am currently in stage 1 part 3. This means that I have already completed the first stage of the research part and gathering information for my project (stage 1) and I also completed the last part of the first stage (part 3) where I had enough information layed out to start my next steps and introducing new ideas for the new technology part. 
+
+
+
 
  
 
