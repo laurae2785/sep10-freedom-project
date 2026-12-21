@@ -26,6 +26,15 @@ For those I had a pretty good amount of bullet points describing how they will w
  ## Engineering Desing Process:
  I am currently in stage 1 part 3. This means that I have already completed the first stage of the research part and gathering information for my project (stage 1) and I also completed the last part of the first stage (part 3) where I had enough information layed out to start my next steps and introducing new ideas for the new technology part. 
 
+## Skills:
+* **Creativity:** For part B of my project, I think creativity was one of the most important skills and one that I personally really love to use! I had the opportunity to really use my mind to create a new and futuristic product/idea, I feel like I had a lot of fun with it and specially when I thought of a new idea and immediately added it to my list. I think creativity is really useful not only because it allows you to create your **own** things but it's also unique for every single person and, it will be something no technology will be able to recreate. Overall, this is one of my favorite skills to use and I will keep using it as much as I can!
+
+* **Attention to detail:** I feel like ever since I'm in SEP class my grammar and attention to detail has improved SO much, Im always very surprised by how much this class has actually changed my way of writing and how now I have the habit to sound professional in every single assignment no matter how little or big it is and, I not only use it in SEP but also in other classes or even outside of class! Now, I doble or triple check my punctuation, I make sure everything is well spelled, make sure everything makes sense nicely and builds on the things I said before. Even though before I still wrote well, the attention to detail has improved a lot in me and I still think there is room for me to keep learning and doing better!
+
+## Next steps: 
+I'm looking forward to being able to learn new skills as well as keep advancing on my project, this class has really taught me a lot!
+
+
 
 
 
